@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "646120833790",
+    "firebase_url": "https://fir-rdba-2d89e-default-rtdb.firebaseio.com",
+    "project_id": "fir-rdba-2d89e",
+    "storage_bucket": "fir-rdba-2d89e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:646120833790:android:31301e1cd3f03ae78bdbaf",
+        "android_client_info": {
+          "package_name": "com.ltimindtree.firebaserdb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXDRW3ben67mXjFqzqvbJOw_maHRu38Pk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:646120833790:android:f28331700403373f8bdbaf",
+        "android_client_info": {
+          "package_name": "com.ltimindtree.myfcmessaging"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXDRW3ben67mXjFqzqvbJOw_maHRu38Pk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:646120833790:android:dc66015c9ebbb3ab8bdbaf",
+        "android_client_info": {
+          "package_name": "com.ltimindtree.recipeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXDRW3ben67mXjFqzqvbJOw_maHRu38Pk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
